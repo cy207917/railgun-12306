@@ -1,0 +1,28 @@
+# 登录态 / 会话（含敏感信息，禁止提交）
+cookies.json
+qr_login.png
+qr_login.html
+
+# 运行时生成的站名库（首次运行自动下载，不入库）
+stations.json
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 逆向参考用的 12306 官方前端 / 第三方源码（含 jQuery 等版权代码，不分发）
+_ref/*.js
+_ref/*.html
+
+# 测试运行产物报告
+_ref/*_report.txt
+
+# 编辑器 / 系统垃圾
+.idea/
+.vscode/
+*.log
+.DS_Store
+Thumbs.db
